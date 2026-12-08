@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abeni — Full-Stack Developer, Ethical Hacker, and CS University Student." />
+  <title>Abeni | Full-Stack Developer &amp; Ethical Hacker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <header class="header">
+    <nav class="nav container">
+      <a href="#top" class="brand">root@<span>abeni</span>_</a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle day and night mode" title="Switch Day / Night mode">
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-label" id="theme-label">Night</span>
+        </button>
+        <button type="button" class="menu-btn" id="menu-btn" aria-label="Toggle menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container" id="top">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <div class="badge fade-up">
+            <span class="pulse-dot"></span>
+            CS University Student &middot; Available for Projects
+          </div>
+
+          <p class="role-line fade-up" style="--d: 80ms">
+            &gt;_ <span id="role-text">Full-Stack Developer</span><span class="caret">|</span>
+          </p>
+
+          <div class="avatar-wrap fade-up" style="--d: 140ms">
+            <div class="avatar-ring">
+              <img src="assets/abeni.jpg" alt="Abeni — Full-Stack Developer and Ethical Hacker" class="avatar-img" />
+            </div>
+          </div>
+
+          <p class="subtitle fade-up" style="--d: 200ms">
+            Full-Stack Developer, Ethical Hacker, and Computer Science undergraduate. I engineer fast web applications from frontend to database—and test them like an attacker.
+          </p>
+
+          <div class="cta-row fade-up" style="--d: 260ms">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Hero Headline -->
+        <div class="hero-visual fade-up" style="--d: 180ms">
+          <h1 class="hero-headline">
+            <span id="headline-text">Hi, I&rsquo;m <span class="accent">Abeni</span>. I build full-stack apps &amp; secure systems.</span><span class="caret" aria-hidden="true">|</span>
+          </h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section container reveal" id="about">
+      <p class="kicker">01 // ABOUT</p>
+      <h2>Builder &amp; Breaker</h2>
+      <div class="two-col">
+        <div class="card">
+          <h3>Full-Stack + Ethical Hacking</h3>
+          <p>
+            I design responsive web interfaces, REST/WebSocket APIs, and SQL databases while applying offensive security practices (OWASP Top 10, Burp Suite, Nmap, Linux hardening) so every system I ship stays resilient.
+          </p>
+        </div>
+        <div class="card">
+          <h3>B.S. in Computer Science</h3>
+          <p class="muted-text">University Undergraduate &middot; Software &amp; Security Focus</p>
+          <div class="tags">
+            <span>Data Structures &amp; Algos</span>
+            <span>Computer Networks</span>
+            <span>Operating Systems</span>
+            <span>Databases</span>
+            <span>Web Security</span>
+            <span>Cryptography</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section container reveal" id="projects">
+      <div class="section-head">
+        <div>
+          <p class="kicker">02 // WORK</p>
+          <h2>Featured Projects</h2>
+        </div>
+        <div class="filters" id="filters">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack</button>
+          <button type="button" class="filter-btn" data-filter="security">Ethical Hacking</button>
+        </div>
+      </div>
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section container reveal" id="skills">
+      <p class="kicker">03 // ARSENAL</p>
+      <h2>Skills &amp; Tools</h2>
+      <div class="skills-grid">
+        <div class="card">
+          <h3>Languages</h3>
+          <div class="tags">
+            <span>JavaScript / TS</span><span>Python</span><span>C / C++</span><span>SQL</span><span>Bash</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Full-Stack</h3>
+          <div class="tags">
+            <span>HTML5 &amp; CSS3</span><span>React / Next.js</span><span>Node.js</span><span>FastAPI</span><span>PostgreSQL</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Ethical Hacking</h3>
+          <div class="tags">
+            <span>Burp Suite</span><span>Nmap</span><span>Wireshark</span><span>OWASP Top 10</span><span>Kali Linux</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>CS &amp; Infra</h3>
+          <div class="tags">
+            <span>Algorithms</span><span>TCP/IP</span><span>Docker</span><span>Git</span><span>Linux</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container reveal" id="contact">
+      <p class="kicker">04 // CONTACT</p>
+      <h2>Get In Touch</h2>
+      <div class="two-col">
+        <div class="card">
+          <p>Open to full-stack projects, security audits, and CS internships.</p>
+          <div class="email-box">
+            <span id="email-text">abeni.sec@university.edu</span>
+            <button type="button" class="btn btn-outline btn-sm" id="copy-btn">Copy</button>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://tryhackme.com/" target="_blank" rel="noopener noreferrer">Udacity↗</a>
+          </div>
+        </div>
+
+        <form class="card contact-form" id="contact-form" novalidate>
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea name="message" rows="3" placeholder="Your message..." required></textarea>
+          <div class="form-foot">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <span id="form-status" class="status-msg"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>&copy; <span id="year"></span> Abeni &middot; Full-Stack &amp; Ethical Hacker</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
